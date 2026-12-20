@@ -9,8 +9,13 @@
 
 ## Projets
 
-**[FoxHub](https://foxhub.redfoxou.dev)** — Store public centralisant la distribution de mes outils. Développé avec Ionic React et Capacitor, il permet d'installer mes APK ou de lancer mes outils web via une interface unique synchronisée en temps réel.  
-`HTML` `CSS` `JavaScript` `Ionic React` `Capacitor`
+**[Port Scanner](https://github.com/RedFoxou06/Port-Scanner)** — Scanner de ports TCP écrit en Rust, utilisable en ligne de commande ou via une interface de bureau. Il analyse une IP, un domaine ou une URL, affiche les ports ouverts avec leur service et leur bannière, et scanne en parallèle pour rester rapide.  
+`Rust` `Tauri` `TypeScript` `React` · [GitHub](https://github.com/RedFoxou06/Port-Scanner)
+
+---
+
+**[Abrège](https://github.com/RedFoxou06/abrege)** — Plugin Claude Code qui ajoute un skill pour résumer en 15 lignes maximum la dernière réponse de Claude ou un texte donné. Il garde les points clés, recopie les commandes importantes telles quelles et n'invente rien. Installable depuis ma marketplace GitHub.  
+`Claude Code` `Markdown` · [GitHub](https://github.com/RedFoxou06/abrege)
 
 ---
 

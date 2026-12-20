@@ -43,4 +43,4 @@ Plus d'information sur mes projets -> [redfoxou.dev](https://redfoxou.dev/)
 
 ## 📊 Statistiques
 
-<img height="160px" src="https://github-stats-extended.vercel.app/api?username=RedFoxou06&theme=tokyonight&hide_border=true&show_icons=true&count_private=true&line_height=24" alt="Statistiques de profil"/> <img height="160px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RedFoxou06&theme=tokyonight&hide_border=true&card_width=380&layout=compact" alt="Langages les plus utilisés"/>
+<img height="160px" src="https://github-stats-extended.vercel.app/api?username=RedFoxou06&theme=tokyonight&hide_border=true&show_icons=true&count_private=true&line_height=24" alt="Statistiques de profil"/>
